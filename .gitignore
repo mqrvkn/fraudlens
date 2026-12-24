@@ -1,0 +1,10 @@
+data/*
+!data/.gitkeep
+.env
+*.pt
+*.pkl
+*.joblib
+.venv/
+__pycache__/
+.ibpynb_checkpoints/
+.DS_Store
